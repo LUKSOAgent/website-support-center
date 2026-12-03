@@ -6,6 +6,12 @@ description: 'LUKSO Support: How to check 2FA Recovery'
 
 # Check 2FA Recovery
 
+:::info Legacy Feature
+
+2FA recovery is a legacy feature and is no longer recommended for new backups. This page is for profiles that already have 2FA recovery set up. To back up your profiles, use [Backup and Restore](./backup-and-restore.md).
+
+:::
+
 If you ever want to recover your profile, a new controller will be added to this Universal Profile from a new extension setup. You must verify multiple steps to check if this new controller can be added to your Universal Profile by the recovery service:
 
 # Verify the recovery controller in your extension

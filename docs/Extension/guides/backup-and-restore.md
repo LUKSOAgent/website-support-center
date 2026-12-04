@@ -19,7 +19,7 @@ Other safe options to restore your Universal Profile:
 - Setting another wallet as a recovery controller, known as [third-party wallet recovery](../../universalprofilecloud/Recovery/set-wallet-recovery.md)
 - Saving the main controller private key from the Browser Extension settings ([**Advanced Feature**](./create-backup.md))
 
-See [Recovery Methods](./create-backup.md) for all options, including legacy 2FA recovery for profiles that already have it set up.
+See [Recovery Methods](./create-backup.md) for all options. Email-based (2FA) recovery has been [discontinued](./create-backup.md#legacy-2fa-recovery).
 
 :::
 

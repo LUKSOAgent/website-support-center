@@ -6,9 +6,9 @@ description: 'LUKSO Support: How to check 2FA Recovery'
 
 # Check 2FA Recovery
 
-:::info Legacy Feature
+:::danger Service Discontinued
 
-2FA recovery is a legacy feature and is no longer recommended for new backups. This page is for profiles that already have 2FA recovery set up. To back up your profiles, use [Backup and Restore](./backup-and-restore.md).
+Email-based (2FA) recovery has been switched off and can no longer be used to recover a profile. Back up your profiles with [Backup and Restore](./backup-and-restore.md) instead. If you lost access, see [Email-based (2FA) Recovery: Discontinued](./create-backup.md#legacy-2fa-recovery).
 
 :::
 

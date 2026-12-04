@@ -25,15 +25,15 @@ Due to the nature of [backups and recovery](../controllers.md#what-happens-durin
 
 :::
 
-## Legacy 2FA Recovery
+## Email-based (2FA) Recovery: Discontinued {#legacy-2fa-recovery}
 
-Email and 2FA recovery through [my.universalprofile.cloud](https://my.universalprofile.cloud/) is a legacy feature and is no longer recommended as a backup method. If you already set it up for a profile, you can still use it to recover that profile: in the extension, choose **Recover** and select **my.universalprofile.cloud**. To confirm your existing setup, see [Check 2FA Recovery](./check-2fa-recovery.md).
+The email-based recovery service on [my.universalprofile.cloud](https://my.universalprofile.cloud/) was switched off after a security incident on 18 November 2026 and is being decommissioned. You can no longer use it to recover a profile. If you lost access to your Universal Profile, email support@lukso.network from the address you used for recovery, and the team will review your case. Full details are in the [post-mortem](https://medium.com/lukso/post-mortem-security-incident-in-the-email-based-recovery-system-029f6f241e2b).
 
 ## Frequently Asked Questions
 
 ### Are legacy 2FA backups secured in a decentralized manner?
 
-No. The legacy 2FA recovery system for Universal Profiles on [my.universalprofile.cloud](https://my.universalprofile.cloud/) is operated by LUKSO and combines Web2 and Web3 security measures. A recovery controller is added to the Universal Profile with [minimal permissions](../controllers.md) to add a new controller address, and its key is stored and secured by LUKSO. The UP Recovery service can only add a new controller after the user approves with their authenticator code and email login. During recovery, a new controller key is generated in the user's local browser extension. After the 2FA approval, the UP Recovery service builds a transaction that adds this controller to the Universal Profile, executes it from the recovery controller and sends it through the LUKSO Transaction Relay Service.
+No. The discontinued 2FA recovery system for Universal Profiles on [my.universalprofile.cloud](https://my.universalprofile.cloud/) was operated by LUKSO and combined Web2 and Web3 security measures. A recovery controller is added to the Universal Profile with [minimal permissions](../controllers.md) to add a new controller address, and its key is stored and secured by LUKSO. The UP Recovery service can only add a new controller after the user approves with their authenticator code and email login. During recovery, a new controller key is generated in the user's local browser extension. After the 2FA approval, the UP Recovery service builds a transaction that adds this controller to the Universal Profile, executes it from the recovery controller and sends it through the LUKSO Transaction Relay Service.
 
 ### Is there a fully decentralized backup method?
 
